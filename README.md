@@ -48,7 +48,9 @@ CSV audit and analytical tables, PNG visualizations, JSON evaluation metrics, an
 
 ## Reference results
 The calibrated **random_forest** model selected via training CV attained held-out ROC-AUC **0.796** and average precision 0.630. Training-only threshold selection yielded 0.18. On the holdout, assumed relative cost was 0.580 per record versus 0.896 at threshold 0.50. Recall rose to 85.3%, with a false-positive rate of 51.4%. This exposes the tradeoff: flagging more applicants may reduce assumed cost while imposing more reviews. Audit subgroup errors before drawing any fairness conclusion.
+![ROC and precision-recall curves](reference_results/discrimination_curves.png)
 
+![Decision cost at each threshold](reference_results/threshold_cost.png)
 Reference outputs were generated from the real public dataset.
 
 ## Responsible use
