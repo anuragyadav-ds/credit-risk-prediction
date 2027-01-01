@@ -1,0 +1,46 @@
+{
+  "selected_model": "random_forest",
+  "test_roc_auc": 0.7955809523809524,
+  "test_average_precision": 0.629820959469431,
+  "test_brier": 0.16075097983656092,
+  "selected": {
+    "threshold": 0.18,
+    "tn": 85.0,
+    "fp": 90.0,
+    "fn": 11.0,
+    "tp": 64.0,
+    "cost_per_record": 0.58,
+    "recall": 0.8533333333333334,
+    "false_positive_rate": 0.5142857142857142
+  },
+  "default_0.5": {
+    "threshold": 0.5,
+    "tn": 156.0,
+    "fp": 19.0,
+    "fn": 41.0,
+    "tp": 34.0,
+    "cost_per_record": 0.896,
+    "recall": 0.4533333333333333,
+    "false_positive_rate": 0.10857142857142857
+  },
+  "flag_all": {
+    "threshold": 0.0,
+    "tn": 0.0,
+    "fp": 175.0,
+    "fn": 0.0,
+    "tp": 75.0,
+    "cost_per_record": 0.7,
+    "recall": 1.0,
+    "false_positive_rate": 1.0
+  },
+  "flag_none": {
+    "threshold": 1.0,
+    "tn": 175.0,
+    "fp": 0.0,
+    "fn": 75.0,
+    "tp": 0.0,
+    "cost_per_record": 1.5,
+    "recall": 0.0,
+    "false_positive_rate": 0.0
+  }
+}
