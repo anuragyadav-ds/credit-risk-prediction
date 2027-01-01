@@ -24,7 +24,7 @@ Mixed-feature preprocessing, dummy/logistic/random forest comparison, calibrated
 Historical coding and labels may reflect outdated practices and bias. Protected/sensitive attributes (including combined personal status/sex, foreign-worker status and age) are excluded from model training; proxies remain. This is educational, not a lending system. Cost units are relative assumptions, not currency.
 
 ## Start here: read the executed notebook
-Open **analysis.ipynb** directly on GitHub. It contains actual tables, plots, numbered code cells, step-by-step explanations and reference findings. The notebook is the primary workflow. The retained command-line pipeline reproduces the core analysis; the expanded notebook adds visualizations and diagnostics.
+Open **Credit_Risk_Intelligence_analysis.ipynb** directly on GitHub. It contains actual tables, plots, numbered code cells, step-by-step explanations and reference findings. The notebook is the primary workflow. The retained command-line pipeline reproduces the core analysis; the expanded notebook adds visualizations and diagnostics.
 
 ## Run locally
 Python 3.10+ recommended. Run from this project directory.
@@ -33,13 +33,13 @@ python -m pip install -r requirements.txt
 python run.py
 python -m unittest discover -s tests
 ```
-Or upload `analysis.ipynb` to Google Colab and run all cells (CPU). Four UCI notebooks download their datasets automatically; you can also set PORTFOLIO_DATA_FILE to a local source file before loading. The diabetes dataset is bundled with scikit-learn. If download fails, obtain german.data from the official dataset page and pass --data PATH.
+Or upload `Credit_Risk_Intelligence_analysis.ipynb` to Google Colab and run all cells (CPU). If the download fails, get german.data from the official dataset page and pass --data PATH.
 
 ## Outputs
 CSV audit and analytical tables, PNG visualizations, JSON evaluation metrics, and a serialized model when applicable. Review the notebook for method choices and evidence. Do not unpickle files from untrusted sources.
 
 ## Repository organization
-- `analysis.ipynb`: narrative, executable workflow
+- `Credit_Risk_Intelligence_analysis.ipynb`: narrative, executable workflow
 - `run.py`: reproducible command-line pipeline
 - `requirements.txt`: dependencies
 - `tests/`: basic regression/validation tests
@@ -53,12 +53,3 @@ Reference outputs were generated from the real public dataset.
 
 ## Responsible use
 This independent educational portfolio project is not a production or clinical/financial decision system. Dataset owners retain their respective rights. Cite the data source above.
-
-
-## Notebook execution evidence
-### Reference findings
-
-The calibrated **random_forest** achieved test ROC-AUC **0.796**, average precision 0.630, and Brier loss 0.161. The training-selected threshold (0.18) produced relative test cost 0.580 per record versus 0.896 at 0.50. Recall increased to 85.3%, but the false-positive rate was 51.4%. This demonstrates a cost/coverage trade-off on a historical benchmark, not an operational lending recommendation.
-
-
-The expanded notebook's outputs were captured from actual execution in Python. The included results are educational benchmark evidence, not products validated for deployment.
